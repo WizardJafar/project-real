@@ -13,7 +13,7 @@ export default function Navbar() {
     { label: "СЕРТИФИКАТ (РУ)", to: "/cert" },
     { label: "КОНТАКТЫ", to: "/contacts" }
   ];
-
+// SOmething
   return (
     <div className=" text-gray-700 min-h-screen">
       {/* HEADER */}
